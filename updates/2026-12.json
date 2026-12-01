@@ -1,0 +1,44 @@
+{
+  "run_date": "2026-12-01",
+  "new": [
+    {
+      "id": "init-21",
+      "company": "Oracle/OpenAI",
+      "company_short": "OpenAI",
+      "program_name": "OpenAI investment in Helmets to Hardhats (veterans into building-trades registered apprenticeships)",
+      "partner_org": "Helmets to Hardhats (H2H); announced by North America's Building Trades Unions (NABTU)",
+      "announcement_date": "2026-11-06",
+      "funding_amount_usd": 500000,
+      "funding_status": "committed",
+      "funding_status_detail": "$500,000 investment from OpenAI to Helmets to Hardhats",
+      "training_centers": [],
+      "states": [],
+      "national": true,
+      "program_type": "apprenticeship",
+      "program_type_detail": "apprenticeship - supports H2H's work connecting veterans with registered apprenticeship opportunities and careers in the unionized construction industry",
+      "trade_types": [
+        "construction"
+      ],
+      "workers_trained": null,
+      "workers_trained_type": "not-disclosed",
+      "workers_trained_detail": "not disclosed - no participant goal or count stated for this investment",
+      "data_center_relevance": "medium",
+      "data_center_relevance_note": "OpenAI is a Stargate data center developer; the release ties the investment to a stronger skilled construction workforce but names no specific data center site",
+      "notes": "OpenAI-only commitment (not Oracle); grouped under Oracle/OpenAI for dashboard company mapping. Release names no specific trades or states. Distinct from the Stargate Michigan and Wisconsin labor agreements (init-15, init-16). Helmets to Hardhats separately received about $1M from BlackRock Future Builders (see init-14).",
+      "source_urls": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/11/06/3397713/0/en/openai-invests-500-000-in-helmets-to-hardhats-to-help-veterans-build-lasting-careers-in-the-building-trades.html",
+          "supports": "Nov 6, 2026 NABTU release: OpenAI invests $500,000 in Helmets to Hardhats to connect veterans with registered apprenticeships and union construction careers"
+        }
+      ]
+    }
+  ],
+  "updated_ids": [
+    "init-7",
+    "init-14",
+    "init-20",
+    "init-2",
+    "init-13"
+  ],
+  "new_states_requiring_regional_impact_entry": []
+}
