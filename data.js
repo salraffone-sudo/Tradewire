@@ -1341,7 +1341,7 @@ var __DATASET_TMP = {
         },
         {
           "url": "https://www.walbridge.com/about/news-events/news-item/walbridge-launches-safety-quality-center-to-strengthen-workforce-readiness-for-hyperscale-data-center-construction/",
-          "supports": "Dec 8, 2026 Walbridge release: launch of the Safety & Quality Center for hyperscale data center construction, developed with IBEW Local 252, the Ann Arbor Electrical JATC and UA Local 190"
+          "supports": "Dec 8, 2026 Walbridge release: launch of the Safety & Quality Center for hyperscale data center construction, developed with IBEW Local 252 and the Ann Arbor Electrical JATC; UA Local 190 supports its use"
         },
         {
           "url": "https://thesuntimesnews.com/walbridge-opens-training-center-at-saline-township-data-center-site/",
