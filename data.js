@@ -1,21 +1,23 @@
 window.DATASET = window.DATASET || {};
 var __DATASET_TMP = {
-  "last_updated": "2026-11-01",
-  "total_disclosed_funding_usd": 266110000,
+  "last_updated": "2026-12-01",
+  "total_disclosed_funding_usd": 266610000,
   "total_committed_funding_usd": 266110000,
   "total_pledged_funding_usd": 0,
   "company_funding": {
     "Google": 50000000,
     "Meta": 116000000,
     "Microsoft": 110000,
-    "BlackRock": 100000000
+    "BlackRock": 100000000,
+    "Oracle/OpenAI": 500000
   },
   "funding_breakdown": {
     "Google.org skilled trades commitment (2026 total, includes the earlier $10M/$15.75M electrical grants)": 50000000,
     "Meta America's Workforce Academy (first-year investment)": 115000000,
     "Meta Be Pro Be Proud partnership ($1M+)": 1000000,
     "Microsoft Datacenter Academy local grants (CVCC $50,000 + DMACC $60,000 scholarships)": 110000,
-    "BlackRock Foundation Future Builders Initiative": 100000000
+    "BlackRock Foundation Future Builders Initiative": 100000000,
+    "OpenAI investment in Helmets to Hardhats": 500000
   },
   "excluded_from_total": [
     "Google Iowa $500,000 curriculum sub-grant (subsumed in the $50M national commitment)",
@@ -28,7 +30,9 @@ var __DATASET_TMP = {
     "Google $15M Virginia Energy Impact Fund (energy affordability)",
     "Vantage $175M Port Washington water/sewer infrastructure investment",
     "Amazon Built Together $1B+ over five years (multi-purpose community framework: education, job training, energy, water, local projects; no trades-specific breakdown)",
-    "BlackRock Future Builders national RFP grants of over $13M (Oct 2026; part of the $100M commitment already counted)"
+    "BlackRock Future Builders national RFP grants of over $13M (Oct 2026; part of the $100M commitment already counted)",
+    "BlackRock Future Builders Veterans Day grants of over $2M (Nov 2026; part of the $100M commitment already counted)",
+    "Amazon Built Together Virginia Fund ('tens of millions'; no firm figure; part of Built Together)"
   ],
   "methodology": "Every value in this dataset was taken from a page fetched during research on 2026-08-24. Values that could not be confirmed from a fetched page are written as 'n.a.'. Hyperscalers covered: Microsoft, Google, Meta, AWS/Amazon, Apple, Oracle/OpenAI, Equinix, Digital Realty, Vantage, plus BlackRock as a closely related AI-infrastructure investor.",
   "workers_actual": 56020,
@@ -426,9 +430,8 @@ var __DATASET_TMP = {
           "supports": "Wisconsin's first Datacenter Academy at Gateway Technical College, Racine, WI, training 'more than 1,000 students in five years'"
         },
         {
-          "url": "https://www.dmacc.edu/west/microsoft-data-center.html",
-          "supports": "Microsoft Datacenter Academy at DMACC West Des Moines, IA; Microsoft providing $60,000 in student scholarships; equipment donation; infrastructure cabling, copper and fiber optic testing | Note: this link no longer functions (returns 404 as of the Oct 1, 2026 link check). Retained as the original citation until a replacement source is published.",
-          "link_status": "dead"
+          "url": "https://www.dmacc.edu/west/west-campus.html",
+          "supports": "Microsoft Datacenter Academy at DMACC West Des Moines, IA; Microsoft providing $60,000 in student scholarships; equipment donation; infrastructure cabling, copper and fiber optic testing (replacement source, Dec 2026: DMACC West campus page)"
         },
         {
           "url": "https://cvcc.edu/cvcc-receives-microsoft-grant/",
@@ -783,6 +786,11 @@ var __DATASET_TMP = {
           "name": "AWA pilot training center",
           "city": "Columbus",
           "state": "OH"
+        },
+        {
+          "name": "New Orleans Career Center (AWA-funded building trades program)",
+          "city": "New Orleans",
+          "state": "LA"
         }
       ],
       "states": [
@@ -805,10 +813,10 @@ var __DATASET_TMP = {
       ],
       "workers_trained": 5000,
       "workers_trained_type": "projected",
-      "workers_trained_detail": "Goal: 'thousands' of workers; approximately 5,000 people initially enrolled in the month-long course per NYT-derived reporting; first cohort began hands-on training in Ohio and Indiana (actual, no size disclosed) | Update 2026-09-20 (Fox News): a Meta spokesperson said 277 students had already graduated in Ohio and Indiana; academy expects about 300 graduates per month across programs (projected).",
+      "workers_trained_detail": "Goal: 'thousands' of workers; approximately 5,000 people initially enrolled in the month-long course per NYT-derived reporting; first cohort began hands-on training in Ohio and Indiana (actual, no size disclosed) | Update 2026-09-20 (Fox News): a Meta spokesperson said 277 students had already graduated in Ohio and Indiana; academy expects about 300 graduates per month across programs (projected). | 2026-11: WBRZ reports the AWA Fiber Technician pathway 'has over 400 graduates'; New Orleans Career Center aims to prepare 500+ young people for entry-level construction jobs over two years (goal, not added).",
       "data_center_relevance": "high",
       "data_center_relevance_note": "built to supply Meta's AI data center buildout; graduates receive guaranteed full-time offers from general contractors working on Meta's data center construction",
-      "notes": "Business Insider reported the program as '$250 million'; every primary and wire source fetched states $115 million as the first-year investment, so $115M is used. | 2026-10 update: Houston general construction program with ABC / Construction & Maintenance Education Foundation (4-week, NCCER credential) scheduled to begin Nov. 2; additional Louisiana program to start in November; fiber technician program (with CBRE) launched in July in Indianapolis and Columbus, first class graduated in August. workers_trained left at the existing projected figure; the 277 actual graduates are recorded in the detail only to avoid mixing types.",
+      "notes": "Business Insider reported the program as '$250 million'; every primary and wire source fetched states $115 million as the first-year investment, so $115M is used. | 2026-10 update: Houston general construction program with ABC / Construction & Maintenance Education Foundation (4-week, NCCER credential) scheduled to begin Nov. 2; additional Louisiana program to start in November; fiber technician program (with CBRE) launched in July in Indianapolis and Columbus, first class graduated in August. workers_trained left at the existing projected figure; the 277 actual graduates are recorded in the detail only to avoid mixing types. | 2026-12 update: AWA's Baton Rouge Construction Ready hub, developed with Associated Builders and Contractors, began four weeks of paid training on Nov. 2, 2026, with a job guaranteed at a Meta data center. On Nov. 10, 2026 the New Orleans Career Center announced Meta AWA funding (local amount not disclosed; part of the $115M) for equipment, materials and instruction in welding, electrical, carpentry and HVAC.",
       "source_urls": [
         {
           "url": "https://about.fb.com/news/2026/06/americas-workforce-academy-free-skilled-trade-training/",
@@ -841,6 +849,14 @@ var __DATASET_TMP = {
         {
           "url": "https://www.foxnews.com/politics/watch-exclusive-look-blue-collar-workforce-fueling-americas-ai-boom",
           "supports": "Sept 20, 2026: 277 graduates in OH/IN; ~300/month expected; Houston program begins Nov. 2; Louisiana program in November"
+        },
+        {
+          "url": "https://www.wbrz.com/news/baton-rouge-students-started-classes-monday-at-a-new-trade-training-hub-backed-by-meta",
+          "supports": "Nov 2, 2026: Baton Rouge Construction Ready hub opens with ABC; four weeks paid training; Fiber Technician pathway has over 400 graduates"
+        },
+        {
+          "url": "https://neworleanscitybusiness.com/blog/2026/11/10/meta-new-orleans-skilled-trades-training/",
+          "supports": "Nov 10, 2026: Meta AWA investment in New Orleans Career Center building trades program; amount not disclosed; 500+ goal over two years"
         }
       ]
     },
@@ -1140,9 +1156,8 @@ var __DATASET_TMP = {
           "supports": "Apple's Waukee, Iowa data center: '150 skilled tradespeople already on-site constructing the physical space'; $6 million contributed to the City of Waukee's Public Improvement Fund; no training, apprenticeship or workforce-development program named"
         },
         {
-          "url": "https://www.dmacc.edu/west/microsoft-data-center.html",
-          "supports": "Central Iowa data center context: Microsoft operates two West Des Moines datacenters with a third planned, Facebook operates in Altoona and 'Apple plans to build one near Waukee' - the Datacenter Academy is a Microsoft, not Apple, program | Note: this link no longer functions (returns 404 as of the Oct 1, 2026 link check). Retained as the original citation until a replacement source is published.",
-          "link_status": "dead"
+          "url": "https://www.dmacc.edu/west/west-campus.html",
+          "supports": "Central Iowa data center context: Microsoft operates two West Des Moines datacenters with a third planned, Facebook operates in Altoona and 'Apple plans to build one near Waukee' - the Datacenter Academy is a Microsoft, not Apple, program (replacement source, Dec 2026: DMACC West campus page)"
         }
       ]
     },
@@ -1202,10 +1217,10 @@ var __DATASET_TMP = {
       ],
       "workers_trained": 12000,
       "workers_trained_type": "projected",
-      "workers_trained_detail": "Goal: more than 12,000 Texans trained for electrical careers; national goal of reaching 50,000 workers over five years | 2026-10-01 national RFP: grants will help more than 5,400 individuals across 26 states (goal; not added to workers_trained to avoid overlap with the 50,000 national goal).",
+      "workers_trained_detail": "Goal: more than 12,000 Texans trained for electrical careers; national goal of reaching 50,000 workers over five years | 2026-10-01 national RFP: grants will help more than 5,400 individuals across 26 states (goal; not added to workers_trained to avoid overlap with the 50,000 national goal). | 2026-11: Mitchell Technical College Foundation grant (over $945,000) supports rural energy trades training for 240 participants over two years (goal; part of the RFP figures above).",
       "data_center_relevance": "high",
       "data_center_relevance_note": "funding is explicitly aimed at the skilled-trades pipeline for AI/data center infrastructure, with the Texas grants tied to BlackRock's Texas data centers",
-      "notes": "Included as a closely related non-hyperscaler AI infrastructure investor commitment. Fortune/ENR reporting of the March 11, 2026 launch ($100M over five years, 50,000 workers) was seen in search results; the 50,000-worker figure is supported here by the fetched aggregate reporting context rather than the BlackRock release. | 2026-11 update: On Oct 1, 2026 BlackRock announced over $13 million to 15 organizations from its national RFP; per-grant amounts not disclosed. This money is part of the $100M Future Builders commitment already counted, so nothing is added to totals. Canada (CAD$15M, Sept 2026) and Germany (EUR 15M, Oct 19, 2026) programs are outside US scope and not included.",
+      "notes": "Included as a closely related non-hyperscaler AI infrastructure investor commitment. Fortune/ENR reporting of the March 11, 2026 launch ($100M over five years, 50,000 workers) was seen in search results; the 50,000-worker figure is supported here by the fetched aggregate reporting context rather than the BlackRock release. | 2026-11 update: On Oct 1, 2026 BlackRock announced over $13 million to 15 organizations from its national RFP; per-grant amounts not disclosed. This money is part of the $100M Future Builders commitment already counted, so nothing is added to totals. Canada (CAD$15M, Sept 2026) and Germany (EUR 15M, Oct 19, 2026) programs are outside US scope and not included. | 2026-12 update: BlackRock's Nov. 11, 2026 Veterans Day announcement detailed about $1M to Helmets to Hardhats (three case managers serving 14 Midwest and Ohio Valley states; registered apprenticeships in construction) and about $1M to NVTSI/REBOOT (Operation Future Builders, San Diego), plus a $250,000 Bob Woodruff Foundation grant (not trades-specific). All are within the $100M commitment already counted.",
       "source_urls": [
         {
           "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/philanthropic-skilled-trades-initiative-texas",
@@ -1222,6 +1237,14 @@ var __DATASET_TMP = {
         {
           "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-future-builders-nationwide-rfp-winners",
           "supports": "Oct 1, 2026: over $13M to 15 national RFP grantees; 5,400+ individuals across 26 states; grantee list with states; 50,000-worker five-year goal"
+        },
+        {
+          "url": "https://www.blackrock.com/corporate/newsroom/announcement/blackrock-veterans-day",
+          "supports": "Nov 11, 2026: ~$1M to Helmets to Hardhats, ~$1M to NVTSI/REBOOT, $250K Bob Woodruff Foundation; 'over $2 million in new grants' through Future Builders"
+        },
+        {
+          "url": "https://www.mitchelltech.edu/news/blackrock-future-builders-grant/",
+          "supports": "Mitchell Technical College Foundation: over $945,000 Future Builders grant; Rural Grid Builders; 240 participants over two years"
         }
       ]
     },
@@ -1434,13 +1457,21 @@ var __DATASET_TMP = {
       "company": "AWS",
       "company_short": "AWS",
       "program_name": "Amazon Built Together: Modular Training Centers and free community college in data center communities",
-      "partner_org": "Local community colleges (agreements with 26 colleges reported in the works; none named); construction partners (unnamed)",
+      "partner_org": "Local community colleges (agreements with 26 colleges reported in the works; none named); construction partners (unnamed); Germanna Community College; Virginia Community College System (VCCS); Virginia Foundation for Community College Education",
       "announcement_date": "2026-10-02",
       "funding_amount_usd": null,
       "funding_status": "not-disclosed",
       "funding_status_detail": "not disclosed for trades training specifically: Built Together is \"more than $1 billion over five years\" across education, job training, energy affordability, water and local projects with no breakdown; Amazon told GeekWire it expects \"more than $100 million up front into community college endowments and roughly another $100 million into expanding its training centers\" (approximate, not counted)",
-      "training_centers": [],
-      "states": [],
+      "training_centers": [
+        {
+          "name": "Amazon Skill Yard at Germanna Community College, Fredericksburg Area Campus",
+          "city": "Fredericksburg",
+          "state": "VA"
+        }
+      ],
+      "states": [
+        "VA"
+      ],
       "national": true,
       "program_type": "not-disclosed",
       "program_type_detail": "not labelled an apprenticeship - free skilled-trades certification programs of 4 to 16 weeks at Modular Training Centers \"with direct pathways to employment at Amazon and our construction partners\", plus free community college certificates/associate degrees",
@@ -1456,7 +1487,7 @@ var __DATASET_TMP = {
       "workers_trained_detail": "Goals, not counted: up to 100,000 learners prepared annually through training centers by end of 2028 (annual rate); 300,000+ students connected to free community college over five years (includes non-trades fields). Each MTC trains approximately 2,000-4,000 learners per year. Existing programs: over 10,000 learners and educators participating across 15 data center regions (programs not named; includes educators).",
       "data_center_relevance": "high",
       "data_center_relevance_note": "Modular Training Centers sit on or near Amazon data center sites and include simulated data halls, mechanical galleries and outside-plant yards (fiber vaults, utility poles, heavy machinery)",
-      "notes": "3 MTCs operating, 6 in development, 16 more planned (network of 25); no center or college named. Communities named as examples: St. Joseph County IN, Montgomery County MO, Loudoun County VA, Madison County MS, Morrow County OR - not listed as training-site states because no training location is tied to them. No union or apprenticeship involvement is mentioned. Related to but distinct from init-10/11/12 (existing AWS programs, not referenced on these pages). The $1B+ total is recorded in excluded_from_total.",
+      "notes": "3 MTCs operating, 6 in development, 16 more planned (network of 25); no center or college named. Communities named as examples: St. Joseph County IN, Montgomery County MO, Loudoun County VA, Madison County MS, Morrow County OR - not listed as training-site states because no training location is tied to them. No union or apprenticeship involvement is mentioned. Related to but distinct from init-10/11/12 (existing AWS programs, not referenced on these pages). The $1B+ total is recorded in excluded_from_total. | 2026-12 update: On Nov. 10, 2026 Amazon and Germanna opened the Amazon Skill Yard (electrical, HVAC, fiber optics, core craft skills, data center operations; amount not disclosed; the page does not say whether it is one of the 25 Modular Training Centers). On Nov. 12, 2026 Amazon announced the Amazon Built Together Virginia Fund, 'tens of millions of dollars' covering community college costs at eight VCCS colleges (Northern Virginia, Germanna, Piedmont Virginia, Southside Virginia, Brightpoint, Rappahannock, Reynolds, Laurel Ridge) in fields including electrical, HVAC and fiber optics; no firm amount, so nothing is added to totals.",
       "source_urls": [
         {
           "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
@@ -1469,6 +1500,49 @@ var __DATASET_TMP = {
         {
           "url": "https://www.geekwire.com/2026/amazon-pledges-1b-to-data-center-communities-warns-that-local-opposition-threatens-u-s-ai-lead/",
           "supports": "Amazon's approximate split: $100M+ community college endowments and ~$100M for training-center expansion; agreements with 26 colleges in the works"
+        },
+        {
+          "url": "https://germanna.edu/about-germanna/news-events/germanna-and-amazon-open-new-hands-skilled-trades-training-center",
+          "supports": "Nov 10, 2026: Germanna and Amazon open the Amazon Skill Yard in Fredericksburg, VA; trades covered; no amount or counts"
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=investing-in-virginias-future-through-built-together",
+          "supports": "Nov 12, 2026: Amazon Built Together Virginia Fund, 'tens of millions of dollars' via the Virginia Foundation for Community College Education; eight colleges named"
+        },
+        {
+          "url": "https://www.princewilliamtimes.com/localnews/amazon-pledges-millions-to-cover-in-demand-career-training-at-virginia-community-colleges/article_44364a66-a1ac-52d8-8f8b-db716d98f9c4.html",
+          "supports": "Nov 17, 2026: Amazon 'did not provide a specific investment total'; fund covers tuition, fees, books and certifications"
+        }
+      ]
+    },
+    {
+      "id": "init-21",
+      "company": "Oracle/OpenAI",
+      "company_short": "OpenAI",
+      "program_name": "OpenAI investment in Helmets to Hardhats (veterans into building-trades registered apprenticeships)",
+      "partner_org": "Helmets to Hardhats (H2H); announced by North America's Building Trades Unions (NABTU)",
+      "announcement_date": "2026-11-06",
+      "funding_amount_usd": 500000,
+      "funding_status": "committed",
+      "funding_status_detail": "$500,000 investment from OpenAI to Helmets to Hardhats",
+      "training_centers": [],
+      "states": [],
+      "national": true,
+      "program_type": "apprenticeship",
+      "program_type_detail": "apprenticeship - supports H2H's work connecting veterans with registered apprenticeship opportunities and careers in the unionized construction industry",
+      "trade_types": [
+        "construction"
+      ],
+      "workers_trained": null,
+      "workers_trained_type": "not-disclosed",
+      "workers_trained_detail": "not disclosed - no participant goal or count stated for this investment",
+      "data_center_relevance": "medium",
+      "data_center_relevance_note": "OpenAI is a Stargate data center developer; the release ties the investment to a stronger skilled construction workforce but names no specific data center site",
+      "notes": "OpenAI-only commitment (not Oracle); grouped under Oracle/OpenAI for dashboard company mapping. Release names no specific trades or states. Distinct from the Stargate Michigan and Wisconsin labor agreements (init-15, init-16). Helmets to Hardhats separately received about $1M from BlackRock Future Builders (see init-14).",
+      "source_urls": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/11/06/3397713/0/en/openai-invests-500-000-in-helmets-to-hardhats-to-help-veterans-build-lasting-careers-in-the-building-trades.html",
+          "supports": "Nov 6, 2026 NABTU release: OpenAI invests $500,000 in Helmets to Hardhats to connect veterans with registered apprenticeships and union construction careers"
         }
       ]
     }
